@@ -2,9 +2,9 @@
 
 # Ahmad Barakat
 
-### Security Analyst
+### Security Analyst · Malware & Incident Response
 
-Investigations, detections and incident response, each one documented end to end with the evidence behind it.
+**Every payload leaves a trail.** I follow malicious payloads from the first click to the last log: phishing lures, hidden PowerShell, living-off-the-land binaries and data stolen over DNS. Every case is documented end to end with the evidence.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmad_Barakat-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmad-barakat-809b19b7/)
 [![Email](https://img.shields.io/badge/Email-ahmadbarakat914@gmail.com-2EE6C9?style=flat-square&logo=gmail&logoColor=black)](mailto:ahmadbarakat914@gmail.com)
@@ -23,9 +23,9 @@ Investigations, detections and incident response, each one documented end to end
 
 | | Case | Highlights |
 |---|---|---|
-| 🎣 | [**Phishing Unfolding**](Security-Operations/Phishing-Unfolding-Live-SOC-Simulation/) | Worked a live phishing attack in real time: PowerShell, reverse shell and DNS alerts tied into one chain. **39 alerts, 100% TP/FP accuracy, 4-minute average resolution** |
 | 👻 | [**Boogeyman 1**](Security-Operations/Boogeyman-1-Phishing-to-DNS-Exfiltration/) | Rebuilt a full intrusion from email, PowerShell logs and a packet capture, then recovered a password database stolen over DNS |
-| 🔍 | [**Benign**](Security-Operations/Benign-LOLBIN-Payload-Investigation/) | Splunk hunt through 14,000 process events to find an imposter account and a certutil.exe payload download |
+| 🎣 | [**Phishing Unfolding**](Security-Operations/Phishing-Unfolding-Live-SOC-Simulation/) | Worked a live phishing attack in real time: PowerShell, reverse shell and DNS alerts tied into one chain. **39 alerts, 100% TP/FP accuracy, 4-minute average resolution** |
+| 🧬 | [**Benign**](Security-Operations/Benign-LOLBIN-Payload-Investigation/) | Splunk hunt through 14,000 process events to find an imposter account and a certutil.exe payload download |
 | 🛡️ | [**PowerShell Suspicious Web Request**](Security-Operations/PowerShell-Suspicious-Web-Request/) | Sentinel KQL detection, proved execution, isolated the host in Defender for Endpoint |
 | 🎯 | [**Domino**](Security-Operations/Domino-Web-App-Pentest-to-Root/) | Web app pentest chaining nine small weaknesses from an open backup folder to root, with a fix for each |
 
