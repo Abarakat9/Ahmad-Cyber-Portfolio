@@ -26,4 +26,4 @@ The capstone investigation for this path, [**Boogeyman 1**](../../Security-Opera
 
 ## Certificate
 
-[ITEC 426 certificate](../../Certifications/itec426-certificate.jpg)
+[ITEC 426 certificate](../../Certifications/itec426-certificate.jpg) · [Verify on TryHackMe](https://tryhackme.com/certificate/THM-G1TAZZHIKA)
