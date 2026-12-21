@@ -1,71 +1,52 @@
-<div align="center">
+![Ahmad Barakat, Security Analyst. Malware, threat hunting and incident response.](assets/banner.jpg)
 
-# Ahmad Barakat
+I like finding out what an attacker did and proving it. This is where I write it all down: what I saw, what I ran, what it meant, and how I'd stop it next time. Every page is the full write-up with screenshots, readable right here.
 
-### Security Analyst · Malware & Incident Response
+[LinkedIn](https://www.linkedin.com/in/ahmad-barakat-809b19b7/) · [ahmadbarakat914@gmail.com](mailto:ahmadbarakat914@gmail.com) · Kansas City
 
-**Every payload leaves a trail.** I follow malicious payloads from the first click to the last log: phishing lures, hidden PowerShell, living-off-the-land binaries and data stolen over DNS. Every case is documented end to end with the evidence.
+## Start with Security Operations
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmad_Barakat-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmad-barakat-809b19b7/)
-[![Email](https://img.shields.io/badge/Email-ahmadbarakat914@gmail.com-2EE6C9?style=flat-square&logo=gmail&logoColor=black)](mailto:ahmadbarakat914@gmail.com)
-![Location](https://img.shields.io/badge/Kansas_City-05080A?style=flat-square&logo=googlemaps&logoColor=2EE6C9)
+The [**Security Operations**](01-Security-Operations/) folder holds my full investigations. If you only have five minutes, read **Boogeyman 1**.
 
-![Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=flat-square)
-![TryHackMe](https://img.shields.io/badge/TryHackMe-Top_2%25-212C42?style=flat-square&logo=tryhackme&logoColor=white)
-![SAL1](https://img.shields.io/badge/TryHackMe-SAL1-212C42?style=flat-square&logo=tryhackme&logoColor=white)
-![KU](https://img.shields.io/badge/University_of_Kansas-Applied_Cybersecurity-0051BA?style=flat-square)
+<table>
+<tr>
+<td width="33%" valign="top"><a href="01-Security-Operations/Boogeyman-1-Phishing-to-DNS-Exfiltration/"><img src="assets/boogeyman.png" alt="Boogeyman 1"></a><br><b><a href="01-Security-Operations/Boogeyman-1-Phishing-to-DNS-Exfiltration/">Boogeyman 1</a></b><br>One phishing email, followed all the way to a password database stolen over DNS</td>
+<td width="33%" valign="top"><a href="01-Security-Operations/Benign-LOLBIN-Payload-Investigation/"><img src="assets/benign.png" alt="Benign"></a><br><b><a href="01-Security-Operations/Benign-LOLBIN-Payload-Investigation/">Benign</a></b><br>Splunk hunt through about 14,000 events for a trusted Windows tool pulling down a payload</td>
+<td width="33%" valign="top"><a href="01-Security-Operations/PowerShell-Suspicious-Web-Request/"><img src="assets/powershell.png" alt="PowerShell Web Request"></a><br><b><a href="01-Security-Operations/PowerShell-Suspicious-Web-Request/">PowerShell Web Request</a></b><br>My own Sentinel detection, from the first alert to an isolated host</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="01-Security-Operations/Phishing-Unfolding-Live-SOC-Simulation/"><img src="assets/phishing.png" alt="Phishing Unfolding"></a><br><b><a href="01-Security-Operations/Phishing-Unfolding-Live-SOC-Simulation/">Phishing Unfolding</a></b><br>A live attack worked in real time: 39 alerts, 100% accuracy, 4-minute average</td>
+<td width="33%" valign="top"><a href="01-Security-Operations/VM-Brute-Force-Detection/"><img src="assets/brute.png" alt="VM Brute Force"></a><br><b><a href="01-Security-Operations/VM-Brute-Force-Detection/">VM Brute Force</a></b><br>Built the rule, checked if anyone got in, contained the machine</td>
+<td width="33%" valign="top"><a href="01-Security-Operations/Domino-Web-App-Pentest-to-Root/"><img src="assets/domino.png" alt="Domino"></a><br><b><a href="01-Security-Operations/Domino-Web-App-Pentest-to-Root/">Domino</a></b><br>The other side: nine small mistakes chained to root, with a fix for each</td>
+</tr>
+</table>
 
-</div>
+Also in there: [threat hunting failed logons](01-Security-Operations/Threat-Hunting-Failed-Logons/) and [Wireshark network analysis](01-Security-Operations/Wireshark-Network-Analysis/).
 
----
+## Everything else
 
-## Start here
-
-| | Case | Highlights |
-|---|---|---|
-| 👻 | [**Boogeyman 1**](Security-Operations/Boogeyman-1-Phishing-to-DNS-Exfiltration/) | Rebuilt a full intrusion from email, PowerShell logs and a packet capture, then recovered a password database stolen over DNS |
-| 🎣 | [**Phishing Unfolding**](Security-Operations/Phishing-Unfolding-Live-SOC-Simulation/) | Worked a live phishing attack in real time: PowerShell, reverse shell and DNS alerts tied into one chain. **39 alerts, 100% TP/FP accuracy, 4-minute average resolution** |
-| 🧬 | [**Benign**](Security-Operations/Benign-LOLBIN-Payload-Investigation/) | Splunk hunt through 14,000 process events to find an imposter account and a certutil.exe payload download |
-| 🛡️ | [**PowerShell Suspicious Web Request**](Security-Operations/PowerShell-Suspicious-Web-Request/) | Sentinel KQL detection, proved execution, isolated the host in Defender for Endpoint |
-| 🎯 | [**Domino**](Security-Operations/Domino-Web-App-Pentest-to-Root/) | Web app pentest chaining nine small weaknesses from an open backup folder to root, with a fix for each |
-
----
-
-## Portfolio
-
-| Folder | What's inside |
+| Folder | What you'll find |
 |---|---|
-| 🛡️ [**Security Operations**](Security-Operations/) | Full investigations: live triage, incident response, detections, threat hunting, packet analysis, one full pentest |
-| 📚 [**TryHackMe Writeups**](TryHackMe-Writeups/) | Module notes from two full paths: [Cyber Defense and Security Operations](TryHackMe-Writeups/Cyber-Defense-and-Security-Operations/) and [Pentesting and Vulnerability Analysis](TryHackMe-Writeups/Pentesting-and-Vulnerability-Analysis/) |
-| 🔑 [**Identity and Access Management**](Identity-and-Access-Management/) | Audit trails, access control risk assessment, password policy review |
-| 🩹 [**Vulnerability Management**](Vulnerability-Management/) | Scan, prioritize, fix, and re-scan to prove it |
-| ☁️ [**Cloud and Security Architecture**](Cloud-and-Security-Architecture/) | Zero Trust IoT architecture, AWS WAF edge defense |
-| 📋 [**GRC**](GRC/) | Business impact analysis, risk management, assessment planning |
-| 🧰 [**Security Tools Labs**](Security-Tools-Labs/) | Tor, John the Ripper, Ghostery, Eraser and Recuva, tested hands-on |
-| 🤖 [**AI and Machine Learning**](AI-and-Machine-Learning/) | Facial recognition classification project |
-| 🏅 [**Certifications**](Certifications/) | Certificates with verification links |
+| [TryHackMe Writeups](02-TryHackMe-Writeups/) | My notes from two full paths, 15 modules each: [cyber defense](02-TryHackMe-Writeups/Cyber-Defense-and-Security-Operations/) and [pentesting](02-TryHackMe-Writeups/Pentesting-and-Vulnerability-Analysis/). Top 2% on TryHackMe |
+| [Identity and Access Management](03-Identity-and-Access-Management/) | Audit trails on Windows Server, access control gaps, password policy review |
+| [Vulnerability Management](04-Vulnerability-Management/) | Scanned a domain controller, fixed the worst finding, scanned again to prove it |
+| [Cloud and Security Architecture](05-Cloud-and-Security-Architecture/) | Zero Trust design for a smart home, and an AWS firewall blocking real attack strings |
+| [GRC](06-GRC/) | Business impact analysis, risk management plan, infrastructure assessment |
+| [Security Tools Labs](07-Security-Tools-Labs/) | Tor, John the Ripper, Ghostery, Eraser and Recuva, tested hands-on |
+| [AI and Machine Learning](08-AI-and-Machine-Learning/) | Facial recognition team project comparing four models |
+| [Certifications](09-Certifications/) | Security+, TryHackMe certificates, and links to verify them |
 
----
-
-## Tools
+## Tools I've used in these projects
 
 | Area | Tools |
 |---|---|
-| SIEM and EDR | Microsoft Sentinel, KQL, Splunk (SPL), Elastic, Defender for Endpoint |
+| SIEM and EDR | Microsoft Sentinel, KQL, Splunk, Elastic, Defender for Endpoint |
 | Forensics and network | Wireshark, tshark, jq, CyberChef, lnkparse, Snort |
 | Offensive testing | Nmap, Burp Suite, Gobuster, Hydra, Metasploit, John the Ripper, Hashcat |
-| Vulnerability management | Nessus, OpenVAS, Nikto, CVSS, NVD, ExploitDB |
-| Cloud and identity | AWS (EC2, ALB, WAF), Microsoft Entra ID, Active Directory, Group Policy |
-| Automation | Python, PowerShell, Shuffle SOAR |
-| Frameworks | MITRE ATT&CK, NIST CSF, NIST SP 800-30 and 800-34, Cyber Kill Chain, OWASP Top 10 |
+| Vulnerability management | Nessus, OpenVAS, Nikto, CVSS |
+| Cloud and identity | AWS (EC2, ALB, WAF), Active Directory, Group Policy |
+| Frameworks | MITRE ATT&CK, Cyber Kill Chain, NIST SP 800-34, OWASP Top 10 |
 
----
+## Education
 
-## Education and certifications
-
-**B.A.S. Applied Cybersecurity**, University of Kansas, 2026 · Honor Roll
-
-- CompTIA Security+ (SY0-701)
-- TryHackMe Testing & Vulnerability Analysis
-- TryHackMe Cyber Defense & Countermeasures
-- TryHackMe Security Analyst Level 1 (SAL1)
+**B.A.S. Applied Cybersecurity**, University of Kansas, 2026, honor roll.

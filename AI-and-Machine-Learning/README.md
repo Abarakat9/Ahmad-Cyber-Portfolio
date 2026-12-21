@@ -1,7 +1,0 @@
-# AI and Machine Learning
-
-| Project | What it shows |
-|---|---|
-| [Facial Recognition ML](Facial-Recognition-ML/) | Built and compared four classification models (KNN, logistic regression, SVM, cosine similarity), all reaching 100% accuracy |
-
-**Tools:** Python · scikit-learn
