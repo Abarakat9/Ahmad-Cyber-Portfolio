@@ -35,6 +35,7 @@ Also in there: [threat hunting failed logons](01-Security-Operations/Threat-Hunt
 | [Security Tools Labs](07-Security-Tools-Labs/) | Tor, John the Ripper, Ghostery, Eraser and Recuva, tested hands-on |
 | [AI and Machine Learning](08-AI-and-Machine-Learning/) | Facial recognition team project comparing four models |
 | [Certifications](09-Certifications/) | Security+, TryHackMe certificates, and links to verify them |
+| [Python Scripting](Python%20Scripting/) | Five tested SOC and IAM utilities in Python, with sample data and PowerShell demonstrations |
 
 ## Tools I've used in these projects
 

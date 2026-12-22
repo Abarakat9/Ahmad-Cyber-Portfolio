@@ -1,0 +1,3 @@
+timestamp,host,ProcessGuid,event_id,Image,TargetFilename
+2026-01-01T00:00:00Z,LAB-PC,synthetic-guid,1,notepad.exe,
+2026-01-01T00:01:00Z,LAB-PC,synthetic-guid,11,notepad.exe,notes.txt
