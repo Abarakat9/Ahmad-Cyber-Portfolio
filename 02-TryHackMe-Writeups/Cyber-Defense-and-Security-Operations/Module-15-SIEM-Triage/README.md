@@ -205,3 +205,19 @@ Read the alert before touching the SIEM. The queries aren't hard. Knowing which 
 - The b374k web shell still had its original name. One Google search and that was it.
 - C2 can just sit on a regular paste site that most companies would never block.
 - The Rar.exe part never set off an alert. That's kind of scary, because that's the step right before the data leaves.
+
+## Analyst review
+
+Close the alert with a disposition, evidence, uncertainty and an escalation decision.
+
+### From my study notes
+
+- Normalisation: turning JSON, XML, plain text logs into one format so they can be searched together.
+- Time pitfalls: my local time and the SIEM's time zone might not match, so the timestamps in the logs can be hours off from what I expect.
+- rex: Splunk command that pulls a field out of the raw log with regex. Used it to get usernames out of the SSH logs.
+- Old-New sort: sorting Kibana results oldest first so the attack reads like a timeline.
+- LOLBin: a built-in Windows tool like certutil or bitsadmin used to download stuff so it doesn't look suspicious.
+
+### Investigation notes
+
+My closing note would include the original alert, the scope I searched, the evidence that changed my assessment and any gaps. If a source was offline, I’d state which conclusion it prevented and who will follow up.

@@ -362,3 +362,15 @@ Right-click a packet → **Follow → TCP/HTTP Stream** to read the full convers
 - **Service and guest accounts** were behind both the VPN breach and the FTP exfil. Neglected accounts are a real risk, which lines up with my IAM work.
 - Every "always allowed" protocol (DNS, HTTP, ICMP) is exactly what attackers abuse.
 - The room says a normal ping is ~74 bytes, which is true for **Windows**. A default **Linux** ping is 98, barely under the 100-byte cutoff.
+
+## Analyst review
+
+Check the traffic direction, sensor location and capture gaps before interpreting missing packets.
+
+### From my study notes
+
+- Host-centric logs: what happened on a machine. OS logs, app logs (Apache, Nginx, MySQL), and security tools (antivirus, EDR, HIDS).
+
+### Investigation notes
+
+If a sensor stops reporting after a network change, a sudden drop in alerts can be misleading. I’d compare traffic volume on either side of the change, check the sensor health logs and confirm that a known benign transaction still reaches the sensor.

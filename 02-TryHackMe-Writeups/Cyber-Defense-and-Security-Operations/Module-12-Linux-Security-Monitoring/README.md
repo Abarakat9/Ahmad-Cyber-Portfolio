@@ -243,3 +243,18 @@ auid vs uid matters. auid is who originally logged in, so it survives sudo and s
 - `echo ... >> authorized_keys` is logged as just "bash" because echo is a builtin.
 - Bash history is easy to skip with a leading space, so it is not a reliable log.
 - Dota3 changes the victim's password so competing botnets cannot get in.
+
+## Analyst review
+
+Check the time zone, authentication service and session owner before merging Linux logs.
+
+### From my study notes
+
+- Typosquatting: a malicious package with a name one letter off, like fastpi instead of fastapi.
+- Discovery: built-in commands to learn about the host, users, processes and network.
+- Ingress tool transfer: downloading more tools with wget, curl or scp.
+- Targeted attacks: espionage and ransomware against specific victims, often through hypervisors.
+
+### Investigation notes
+
+On a shared Linux server, the identity originally authenticated can differ from the effective user running a process. I’d retain both where available, record the host time zone and compare the service logs with the audit trail before assigning an action to a person.

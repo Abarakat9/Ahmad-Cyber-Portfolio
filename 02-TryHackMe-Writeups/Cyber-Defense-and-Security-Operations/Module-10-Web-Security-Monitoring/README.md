@@ -216,3 +216,19 @@ Logs tell you what and when. Packets tell you what was actually sent. You need b
 - The logs proved an attack happened, but only the PCAP showed what got stolen.
 - WordPress stores content in a database, so malicious code can hide where file searches never look.
 - A CDN's cache can be dodged with just a random query string.
+
+## Analyst review
+
+Compare gateway and application logs before concluding a request reached the backend.
+
+### From my study notes
+
+- XSS (Cross-Site Scripting): a malicious script runs in a trusted site and hits the visitor’s browser.
+- CSRF (Cross-Site Request Forgery): tricks your browser into sending a request you never meant to make.
+- Clickjacking: invisible layers on a page make you click something different from what you see.
+- SQLi (SQL Injection): user input changes the database query, so attackers can read or dump data.
+- Command injection: user input gets run as a system command on the server.
+
+### Investigation notes
+
+A gateway response can be different from what the application recorded. For a disputed request I’d compare the request ID, upstream response, authenticated identity and any resulting database or audit event. A successful HTTP response by itself does not establish a successful change.

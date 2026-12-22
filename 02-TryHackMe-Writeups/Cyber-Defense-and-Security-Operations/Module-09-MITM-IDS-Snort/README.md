@@ -22,7 +22,6 @@ How a man-in-the-middle attack looks in a packet capture, how an IDS detects thi
 
 - A **MITM (Man-in-the-Middle)** attack is when an attacker sits between a user and a site and reads or changes the traffic.
 - The usual goal is stealing **credentials**.
-- In this lab it was a 3-step chain: **ARP spoof, then DNS spoof, then SSL strip.**
 
 ### ARP spoofing
 
@@ -152,3 +151,18 @@ Rules go in `/etc/snort/rules/local.rules`.
 None of the three MITM steps is that strong alone. Chained together, they turned a TLS-protected login into a plaintext password.
 
 **What else surprised me:** the IDS Fundamentals room uses **Snort 3** (`snort.lua`), while the Snort room uses **Snort 2** (`snort.conf`).
+
+## Analyst review
+
+A signature match needs packet context and a check for expected activity.
+
+### From my study notes
+
+- Signature-based: matches known attacks. It’s fast but misses zero-days.
+- What surprised me: This room uses Snort 3 (snort.lua), while the Snort room uses Snort 2 (snort.conf).
+- NBA (Network Behaviour Analysis): needs a training period called baselining before it works.
+- sid: a unique ID. Our own rules should be 1,000,000 or higher.
+
+### Investigation notes
+
+If the same signature fires across many hosts just after a software update, I’d compare the destination and request details with the deployment schedule. Any proposed suppression needs a narrow scope, an owner and an expiry so it doesn’t hide unrelated traffic later.

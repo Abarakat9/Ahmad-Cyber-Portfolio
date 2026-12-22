@@ -134,13 +134,9 @@ I use `!( )` instead of `!=` because older Wireshark versions marked `!=` as dep
 - **ICMP**: Internet Control Message Protocol
 - **TLS / SSDP**: Transport Layer Security / Simple Service Discovery Protocol
 
-**Spotting Nmap scans**
+**Interpreting connection attempts**
 
-| Nmap scan | Type | Wireshark filter |
-|---|---|---|
-| `nmap -sT` | Connect scan | `tcp.flags.syn==1 and tcp.flags.ack==0 and tcp.window_size > 1024` |
-| `nmap -sS` | SYN scan | `tcp.flags.syn==1 and tcp.flags.ack==0 and tcp.window_size <= 1024` |
-| `nmap -sU` | UDP scan | `icmp.type==3 and icmp.code==3` |
+A TCP window size alone cannot identify a scanner. Compare complete handshakes, resets, response patterns and timing across the capture before attributing the traffic.
 
 **Other filters**
 
@@ -205,3 +201,15 @@ I use `!( )` instead of `!=` because older Wireshark versions marked `!=` as dep
 ## Takeaway
 
 Logs give me the summary, packets give me the content. Capture filters and display filters are different syntax, and that tripped me up more than once.
+
+## Analyst review
+
+Use the stream and timestamps to connect a request with its response.
+
+### From my study notes
+
+- IEEE: Institute of Electrical and Electronics Engineers (MAC vendor lookup)
+
+### Investigation notes
+
+A packet capture can show a conversation without establishing who initiated the action on the endpoint. I’d record the stream, timestamps, direction and capture location, then correlate the connection with a local process if endpoint records are available.

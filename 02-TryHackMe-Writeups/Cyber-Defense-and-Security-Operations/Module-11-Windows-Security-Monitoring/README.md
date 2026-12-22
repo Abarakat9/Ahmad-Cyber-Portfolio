@@ -213,3 +213,19 @@ The Logon ID is the thread that ties every event in a session together. Once I h
 - Sysmon 1 only shows that `powershell.exe` launched and how. Without 4104 you can't see what was typed after that.
 - An unknown account got ignored because the name sounded like Windows.
 - Default logs alone can catch an RDP breach: failures, then a success from the same IP.
+
+## Analyst review
+
+Tie the account and logon type to a specific computer and event record.
+
+### From my study notes
+
+- Phishing: an email or download tricks the user into running malware.
+- Double extension: a file like invoice.pdf.exe that looks like a PDF because Windows hides extensions.
+- Malicious USB: infected drive that skips the firewall and can work offline.
+- Discovery: attacker runs built-in commands to learn about the machine.
+- Exfiltration: zipping up stolen files and sending them out.
+
+### Investigation notes
+
+For a remote logon, I’d check the destination computer, source address, account and logon type together. Then I’d look for process creation and group changes in the same session. A matching username on a different computer may belong to a separate session.

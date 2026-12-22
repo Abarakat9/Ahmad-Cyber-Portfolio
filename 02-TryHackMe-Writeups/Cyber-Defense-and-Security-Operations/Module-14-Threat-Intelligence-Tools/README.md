@@ -182,3 +182,15 @@ Always cross-check sources. Any single lookup can mislead you.
 - Sandboxes only run for a couple of minutes, so slow malware can walk right past them.
 - One swapped letter makes a lookalike domain, and an IDN one can look identical on screen.
 - A known VPN can close an alert, but the same odd login with no VPN match stays open.
+
+## Analyst review
+
+Check when an indicator was last seen and whether it is shared infrastructure.
+
+### From my study notes
+
+- Feed vs platform: a feed is a stream of indicators (CSV, JSON, STIX). A platform like MISP or OpenCTI is where they get stored, linked together, and shared with rules.
+
+### Investigation notes
+
+Before recommending an IP block I’d check the observation date and whether the address hosts unrelated services. A recently observed URL tied to the case may give a more precise control. I’d also record when the block should be reviewed.

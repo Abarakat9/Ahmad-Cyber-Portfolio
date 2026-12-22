@@ -182,3 +182,15 @@ Example: an employee works from home. Their computer becomes the VPN client, enc
 ## Takeaway
 
 Knowing what normal looks like for each protocol (and its port) is what makes the weird stuff stand out later in Wireshark and the SIEM.
+
+## Analyst review
+
+Correlate address assignments with the time of the event before attributing an IP to a device.
+
+### From my study notes
+
+- IMAP: synchronize messages across multiple devices within network
+
+### Investigation notes
+
+The same address can belong to two laptops over the course of a day. I’d line up the lease interval with the event, then check the endpoint record for that device. If the only available address belongs to a shared gateway, the ticket should state that attribution is still open.

@@ -163,3 +163,16 @@ It doesn't replace analysts. Analysts write the playbooks, and the real ones (ph
 ## Takeaway
 
 The alert comment is the handoff. Raw logs age out in months but the alert stays, so the context has to live there.
+
+## Analyst review
+
+Document who made the triage decision and what would change it.
+
+### From my study notes
+
+- Triage: assign to yourself, move to In Progress, read it. Then who's affected, what happened, what happened around it, check threat intel. Then verdict + comment + close.
+- Escalate when: real attack, remediation needed, someone outside SOC needs telling, or you just don't get it. Better to ask than close blind.
+
+### Investigation notes
+
+If the first analyst has confirmed delivery of an email but has no endpoint visibility, the handoff should say exactly that. A second analyst can check browser and process activity without repeating the entire message review. A short note about the missing data also keeps the team from closing the case too early.

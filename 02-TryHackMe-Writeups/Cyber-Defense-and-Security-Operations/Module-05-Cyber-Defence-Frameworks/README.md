@@ -101,3 +101,11 @@ Every technique has an ID (e.g. T1136), a description, known groups and software
 ## Takeaway
 
 Blocking a hash is trivial to dodge. Detecting behavior forces the attacker to rebuild everything.
+
+## Analyst review
+
+Use observable behavior to support a technique mapping. Record the evidence separately from the label.
+
+### Investigation notes
+
+A technique label helps another analyst find related activity. I’d keep the original event and explain the mapping in one sentence. If the only clue is a process name, the parent process, arguments and surrounding activity may change how I classify it.

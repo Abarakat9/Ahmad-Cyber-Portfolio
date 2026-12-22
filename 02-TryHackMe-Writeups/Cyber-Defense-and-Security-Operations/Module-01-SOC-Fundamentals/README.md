@@ -136,3 +136,17 @@ ipconfig /all
 ## Takeaway
 
 Humans are still the weakest link. A lot of what a SOC catches starts with a person clicking something or a system nobody patched.
+
+## Analyst review
+
+Distinguish a queue, an escalation and a confirmed incident. Record who owns the next action.
+
+### From my study notes
+
+- Red Team: Offensive security experts, pentesters, or ethical hackers who look for security issues
+- GRC Team: Specialists managing policies and ensuring compliance with regulations
+- Blue Team: Defensive security experts like SOC analysts, engineers, or incident responders
+
+### Investigation notes
+
+A useful escalation gives the next analyst a question they can answer. For an unfamiliar sign-in, I’d include the account, the device, the UTC time and the reason the source looks unusual. A confirmed travel itinerary could change the decision. The next shift should know whether anyone has contacted the user yet.

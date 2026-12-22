@@ -191,3 +191,15 @@ action: failed
 ## Takeaway
 
 Single logs rarely mean anything. The SIEM is what lines up a VPN login, a PowerShell run and an outbound connection into one story.
+
+## Analyst review
+
+Compare the raw event with extracted fields and verify the search window and time zone.
+
+### From my study notes
+
+- Failed VPN attempts - filter action: failed, table on UserName + Source_ip to spot brute-forcing or one user failing a ton
+
+### Investigation notes
+
+When a search unexpectedly returns zero rows, I’d check whether the source sent any data in that window. Then I’d compare a single raw event with the parsed user, host and time fields. A field rename after a parser update can make an active source appear quiet.

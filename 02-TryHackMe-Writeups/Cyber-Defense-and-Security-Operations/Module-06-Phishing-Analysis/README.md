@@ -105,3 +105,11 @@ Look for things that connect multiple emails or attacks, such as the same domain
 ## Takeaway
 
 One odd detail isn't proof. A bunch of small indicators that all point the same way is.
+
+## Analyst review
+
+Preserve the original message and compare delivery, interaction and endpoint evidence.
+
+### Investigation notes
+
+In a case report I’d separate the number of recipients from the number of users who interacted with the message. A link opened by a security gateway can look like a click. Browser history or a matching endpoint event would give me more confidence before I escalated it.
