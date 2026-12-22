@@ -10,7 +10,7 @@ Parses sender and Reply-To, defangs extracted HTTP(S) URLs, and reports attachme
 
 ## Test
 
-From the Python Scripting directory:
+From the `05-Python-Scripting` directory, run
 
 ```powershell
 python email_triage.py examples/sample.eml

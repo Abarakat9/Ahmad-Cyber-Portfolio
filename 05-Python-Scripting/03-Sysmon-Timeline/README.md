@@ -10,7 +10,7 @@ Normalizes timestamps, sorts events and groups them by host and ProcessGuid. Eve
 
 ## Test
 
-From the Python Scripting directory:
+From the `05-Python-Scripting` directory, run
 
 ```powershell
 python sysmon_timeline.py examples/sysmon.csv

@@ -1,8 +1,14 @@
 ![Ahmad Barakat, Security Analyst. Malware, threat hunting and incident response.](assets/banner.jpg)
 
+<img align="right" width="135" alt="Ahmad Barakat" src="assets/ahmad-barakat.webp">
+
 I’m Ahmad Barakat, a University of Kansas graduate with a B.A.S. in Applied Cybersecurity (Honor Roll). I’m from Palestine and based in the Kansas City area. I use Windows logs, packet captures and SIEM searches to investigate security alerts. These are my lab reports, project notes and policies.
 
 [TryHackMe · ahmadbarakat914](https://tryhackme.com/p/ahmadbarakat914) · [LinkedIn](https://www.linkedin.com/in/ahmad-barakat-809b19b7/) · [ahmadbarakat914@gmail.com](mailto:ahmadbarakat914@gmail.com) · Kansas City
+
+[Certifications](08-Certifications/) · [Python scripts](05-Python-Scripting/) · [GRC policies](06-GRC/)
+
+<br clear="right">
 
 ## Start with Security Operations
 
@@ -30,12 +36,18 @@ The [**Security Operations**](01-Security-Operations/) folder holds my full inve
 | [TryHackMe Writeups](02-TryHackMe-Writeups/) | My notes from two full paths, 15 modules each: [cyber defense](02-TryHackMe-Writeups/Cyber-Defense-and-Security-Operations/) and [pentesting](02-TryHackMe-Writeups/Pentesting-and-Vulnerability-Analysis/). Top 2% on TryHackMe in December 2026 |
 | [Identity and Access Management](03-Identity-and-Access-Management/) | Audit trails on Windows Server, access control gaps, password policy review |
 | [Vulnerability Management](04-Vulnerability-Management/) | Scanned a domain controller, fixed the worst finding, scanned again to prove it |
-| [Cloud and Security Architecture](05-Cloud-and-Security-Architecture/) | Zero Trust design for a smart home, and an AWS firewall blocking real attack strings |
+| [Python Scripting](05-Python-Scripting/) | Five Python tools for Windows logs, PowerShell, email and identity audits, with sample data and test results |
 | [GRC](06-GRC/) | Security policies, proposed control standards, risk assessments and original academic work |
-| [Security Tools Labs](07-Security-Tools-Labs/) | Tor, John the Ripper, Ghostery, Eraser and Recuva, tested hands-on |
-| [AI and Machine Learning](08-AI-and-Machine-Learning/) | Lead software developer for a Python facial recognition project |
-| [Certifications](09-Certifications/) | Security+, [Security Analyst Level 1](09-Certifications/#security-analyst-level-1) learning path and other TryHackMe certificates |
-| [Python Scripting](Python%20Scripting/) | Five Python tools for Windows logs, PowerShell, email and identity audits, with sample data and test results |
+| [Cloud and Security Architecture](07-Cloud-and-Security-Architecture/) | Zero Trust design for a smart home, and an AWS firewall blocking real attack strings |
+| [Certifications](08-Certifications/) | Security+, [Security Analyst Level 1](08-Certifications/#security-analyst-level-1) and other TryHackMe certificates |
+| [AI and Machine Learning](09-AI-and-Machine-Learning/) | Lead software developer for a Python facial recognition project |
+| [Security Tools Labs](10-Security-Tools-Labs/) | Tor, John the Ripper, Ghostery, Eraser and Recuva, tested hands-on |
+
+## TryHackMe
+
+[![My TryHackMe profile, ranked in the top 2% in December 2026](assets/tryhackme-profile.webp)](https://tryhackme.com/p/ahmadbarakat914)
+
+[View my current profile](https://tryhackme.com/p/ahmadbarakat914) · [Read my lab notes](02-TryHackMe-Writeups/)
 
 ## Tools I've used in these projects
 

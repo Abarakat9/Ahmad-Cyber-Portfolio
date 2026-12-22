@@ -10,7 +10,7 @@ Compares stable account and group IDs, reports added and removed memberships, an
 
 ## Test
 
-From the Python Scripting directory:
+From the `05-Python-Scripting` directory, run
 
 ```powershell
 python iam_diff.py examples/before.csv examples/after.csv --privileged admins

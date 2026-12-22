@@ -10,7 +10,7 @@ The script sorts events by timestamp and groups them by domain, account, source 
 
 ## Test
 
-From the Python Scripting directory:
+From the `05-Python-Scripting` directory, run
 
 ```powershell
 python logon_chain.py examples/logons.csv

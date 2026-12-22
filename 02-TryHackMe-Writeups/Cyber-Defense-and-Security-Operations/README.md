@@ -26,4 +26,4 @@ The capstone investigation for this path, [**Boogeyman 1**](../../01-Security-Op
 
 ## Certificate
 
-[Certificate](../../09-Certifications/cyber-defense-certificate.jpg) · [Verify on TryHackMe](https://tryhackme.com/certificate/THM-G1TAZZHIKA)
+[Certificate](../../08-Certifications/cyber-defense-certificate.jpg) · [Verify on TryHackMe](https://tryhackme.com/certificate/THM-G1TAZZHIKA)

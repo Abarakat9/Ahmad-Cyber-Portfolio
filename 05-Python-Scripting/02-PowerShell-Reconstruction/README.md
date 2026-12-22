@@ -10,7 +10,7 @@ Groups fragments by host and script block ID, orders them by message number and 
 
 ## Test
 
-From the Python Scripting directory:
+From the `05-Python-Scripting` directory, run
 
 ```powershell
 python powershell_log.py examples/blocks.csv

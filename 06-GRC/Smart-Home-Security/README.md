@@ -3,7 +3,7 @@
 **Version 2.0 · Proposed portfolio revision · December 2026**  
 **Policy owner** — Application security lead · **Approval** — Product owner and security lead · **Review** — Every six months and after a material change or incident
 
-[Original eight-page capstone PDF](Original.pdf) · [Project architecture](../../05-Cloud-and-Security-Architecture/KEVIN-Smart-Home-Security/)
+[Original eight-page capstone PDF](Original.pdf) · [Project architecture](../../07-Cloud-and-Security-Architecture/KEVIN-Smart-Home-Security/)
 
 I worked on security architecture for our University of Kansas capstone. The original group policy set out the roles, encryption, device enrollment and monitoring requirements. This revision specifies how to test them and how to handle failures. The requirements below are proposed design decisions. They do not attest to production deployment, legal compliance or certification.
 
