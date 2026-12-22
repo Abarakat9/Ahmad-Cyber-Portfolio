@@ -65,3 +65,11 @@ Closed as True Positive.
 - **50 failures in the window**: high enough to ignore normal typos and retries, low enough to catch scripted guessing early.
 - **Group by `DeviceName` and `RemoteIP`**: ties the attack to a source, which makes "did this IP ever get in?" a one-line follow-up.
 - **Check for a successful logon before closing**: skipping that step is how real intrusions get closed as noise.
+
+## Investigation workflow
+
+Group failed logons by remote IP, account and host, then compare any successful logons using the same time window. A failure burst alone indicates attempted access, not compromise. If a success exists, inspect logon type, endpoint timeline, subsequent process activity and any privilege changes. Record all relevant timestamps in UTC.
+
+## Rule validation
+
+Test synthetic failures below and above the configured threshold; check entity mapping, duplicated incidents, known scanners and expected administrative activity. Record the rule version, query time range, incident ID and responder decision. Isolation is appropriate only with authorized scope and a recovery plan.

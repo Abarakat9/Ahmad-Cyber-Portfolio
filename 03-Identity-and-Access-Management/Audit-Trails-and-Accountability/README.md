@@ -1,5 +1,9 @@
 # Audit Trails and Accountability on Windows Server
 
+**Blue Team · Identity and access management**
+
+I tested whether Windows recorded enough evidence to trace a failed sign-in or an object access request to a specific identity. Event 4625 records a failed logon. A 4656 request alone does not establish that a file was read.
+
 Tools: Group Policy, Event Viewer, PowerShell `Get-EventLog`
 
 Accountability is the last A in IAAA: if you can't show who did what and when, access control is just a guess. In this lab I turned on auditing in an Active Directory domain, generated real logon and file access events, and then found them again with Event Viewer and PowerShell.

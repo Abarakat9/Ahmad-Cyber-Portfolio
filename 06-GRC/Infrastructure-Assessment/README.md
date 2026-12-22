@@ -1,5 +1,7 @@
 # Infrastructure Assessment
 
+[Original coursework text](Original.md)
+
 Type: assessment plan (scope, threats, methodology, and schedule)
 
 A plan for assessing the IT infrastructure of a fictional five-location company. It covers the scoping and methodology phase that comes before any hands-on scanning: what gets evaluated, how, and when.
@@ -51,3 +53,7 @@ The assessment covers IT infrastructure only. Employee devices and physical secu
 ## Takeaway
 
 This is the front end of the vulnerability management process. You can't scan and prioritize what you haven't first inventoried and scoped.
+
+## Operational follow-up and evidence
+
+Maintain an asset and dependency inventory with owner and criticality. Record scope, exclusions, assessment date, evidence, confidence and remediation priorities. Validate high-impact findings with asset owners and retest after the change.

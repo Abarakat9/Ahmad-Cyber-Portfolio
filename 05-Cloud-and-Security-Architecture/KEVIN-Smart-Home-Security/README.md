@@ -1,5 +1,7 @@
 # K.E.V.I.N.: Smart Home Security Architecture
 
+[Security architecture policy and original capstone PDF](../../06-GRC/Smart-Home-Security/)
+
 Team capstone project | My role: Security Architect | Frameworks: NIST SP 800-207, NIST IR 8259, OWASP IoT Top 10
 
 K.E.V.I.N. (Key Environmental Virtual Intelligence Network) is a smart home dashboard that brings IoT devices, cameras, sensors, and climate controls into one interface. I was the Security Architect on a three-person team, responsible for the security design and compliance documentation. This page has the full security compliance policy and my full research paper on AI and Zero Trust.

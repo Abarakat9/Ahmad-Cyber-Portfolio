@@ -60,3 +60,11 @@ The smart-home application gets a hardened internet edge: requests that match th
 ## Related
 
 - [K.E.V.I.N. Smart Home Security Architecture](../KEVIN-Smart-Home-Security/): the application this edge defense protects, including the full compliance policy and Zero Trust research.
+
+## Architecture review
+
+The firewall is one control in the HTTP path, not a substitute for server-side authorization, input validation or parameterized database queries. Restrict direct backend access to the load balancer security group; use encrypted listener connections and monitor both application and WAF logs.
+
+## Validation and maintenance
+
+Compare known benign requests with blocked test patterns; inspect matched rule IDs, HTTP response and origin access logs. Tune narrowly scoped exceptions, monitor false positives and retest after managed rule updates. The observed HTTP 403 establishes blocking for those tests, not comprehensive protection.

@@ -9,7 +9,7 @@ My full investigations, start to finish, with screenshots at each step. New here
 | [**Boogeyman 1: Phishing to DNS Exfiltration**](Boogeyman-1-Phishing-to-DNS-Exfiltration/) | Rebuilt a full intrusion from an email, PowerShell logs and a packet capture, then recovered a password database stolen over DNS |
 | [**Benign: LOLBIN Payload Download**](Benign-LOLBIN-Payload-Investigation/) | Used Splunk to find an imposter account, a rogue scheduled task and a certutil.exe payload download on an HR machine |
 | [**PowerShell Suspicious Web Request**](PowerShell-Suspicious-Web-Request/) | Wrote the Sentinel detection, proved three scripts had run (one a ransomware simulator), isolated the host |
-| [**Phishing Unfolding: Live SOC Simulation**](Phishing-Unfolding-Live-SOC-Simulation/) | Worked a live phishing attack as it spread. 39 alerts closed, 100% true and false positive accuracy, 4-minute average |
+| [**Phishing Unfolding: Live SOC Simulation**](Phishing-Unfolding-Live-SOC-Simulation/) | Splunk triage of PowerShell, DNS and outbound connections in a simulated incident |
 
 ## Detection and hunting
 
@@ -26,3 +26,8 @@ My full investigations, start to finish, with screenshots at each step. New here
 | [Domino: Web App Pentest to Root](Domino-Web-App-Pentest-to-Root/) | Chained nine small weaknesses from an open backup folder to root, with a fix for each |
 
 **Tools:** Microsoft Sentinel, KQL, Defender for Endpoint, Splunk, Wireshark, tshark, jq, CyberChef, MITRE ATT&CK
+
+
+## Blue Team · Identity monitoring
+
+[Audit Trails and Accountability](../03-Identity-and-Access-Management/Audit-Trails-and-Accountability/) covers Windows logon and object access auditing through Group Policy, Event Viewer and PowerShell.

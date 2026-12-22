@@ -1,5 +1,7 @@
 # Business Impact Analysis (BIA): Initech Technologies
 
+[Original coursework text](Original.md)
+
 Framework: NIST SP 800-34 (contingency planning)
 
 A Business Impact Analysis for Initech Technologies, a fictional software firm. I identified its essential business functions, set recovery objectives for each one, and ranked them so the company knows what to restore first after a disruption.
@@ -53,3 +55,7 @@ The same diagram as a table:
 
 - *NIST SP 800-34*. NIST. (2021, April 23). https://www.nist.gov/privacy-framework/nist-sp-800-34
 - Wilson, M. (2022). *Establishing RPO and RTO targets for cloud applications*. https://aws.amazon.com/blogs/mt/establishing-rpo-and-rto-targets-for-cloud-applications
+
+## Operational follow-up and evidence
+
+For each critical service, identify dependencies, business owner, outage tolerance, recovery time and recovery point objectives. Test recovery against the documented targets, not simply whether a backup exists. Record actual results and unresolved gaps.

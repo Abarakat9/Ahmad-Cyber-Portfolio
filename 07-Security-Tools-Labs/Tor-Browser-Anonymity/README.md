@@ -42,3 +42,11 @@ This proves that HTTPS doesn't give you anonymity. HTTPS encrypts the content, b
 ## Takeaway
 
 For a SOC, a login from a Tor exit node means the source IP tells you nothing about who the user really is. That's why a lot of orgs flag or block known Tor exit IPs on sensitive logins.
+
+## Threat model
+
+Tor can reduce direct network visibility of the destination and source address, but account sign-ins, downloaded files, browser changes and endpoint compromise can undermine anonymity. HTTPS still matters for end-to-end protection.
+
+## Evaluation
+
+Test only benign destinations; compare observed exit IP and HTTPS indicators. Record limitations and avoid representing Tor as a guarantee of anonymity.

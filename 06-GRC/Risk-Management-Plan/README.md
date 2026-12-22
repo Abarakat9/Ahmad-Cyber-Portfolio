@@ -1,5 +1,7 @@
 # Risk Management Plan: Student Online Marketplace
 
+[Original coursework text](Original.md)
+
 Type: project risk plan (risk identification, mitigation, and monitoring)
 
 A risk management plan for a student online marketplace project. I sorted the risks into four categories, rated the impact of each, and wrote mitigations that fit a student budget.
@@ -50,3 +52,7 @@ Security is the only category rated a full High, so it gets the strongest contro
 - Review risks at the end of each project phase
 - Update mitigation strategies as the project progresses
 - Document new risks that appear during testing or launch
+
+## Operational follow-up and evidence
+
+Use a consistent likelihood and impact scale, assign owners and target dates, document controls and residual risk, and require management approval for acceptance. Review overdue actions monthly and update the register after major changes or incidents.

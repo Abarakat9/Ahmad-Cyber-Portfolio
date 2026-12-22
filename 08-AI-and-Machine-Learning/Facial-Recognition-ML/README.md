@@ -1,8 +1,10 @@
 # Facial Recognition System Using AI and Python
 
+**Lead software developer · ITEC 612 · Group 1 · University of Kansas**
+
 Tools: Python, dlib, face_recognition, NumPy, SVM, KNN, Logistic Regression, Cosine Similarity
 
-A complete facial recognition pipeline in Python, from raw image collection through preprocessing, face detection, embedding generation, and classification. This was a four-person team project. I wrote the preprocessing script and the feature extraction pipeline. All four classifiers reached 100% accuracy on a small 20-image test set, which the report treats as a limitation and not a victory.
+A complete facial recognition pipeline in Python, from raw image collection through preprocessing, face detection, embedding generation, and classification. This was a four-person team project. I wrote the preprocessing script and the feature extraction pipeline. All four classifiers reached 100% accuracy on a small 20-image test set, too small a sample to predict real-world performance.
 
 **On this page:** [Introduction](#introduction) | [Project Stages](#project-stages) | [Methodology](#methodology) | [Results](#results-and-comparison) | [Challenges](#challenges-faced) | [Ethics](#ethical-reflection) | [My Role](#team-contribution-and-my-role) | [Probability and AI Confidence](#probability-and-ai-confidence)
 
@@ -94,7 +96,7 @@ All four models achieved 100% accuracy on both the validation and test sets.
 
 Per-class precision, recall, and F1-score were all 1.00 for every individual across all four models. The confusion matrices were perfect diagonal matrices with zero off-diagonal entries, meaning no celebrity in the test set was misclassified.
 
-**Why it was perfect.** The perfect accuracy is a direct consequence of high-quality face embeddings combined with a small dataset. The library's underlying deep network produces embeddings that are highly discriminative, meaning the 10 individuals are well separated in the 128-dimensional embedding space. With only 10 classes and 20 test samples, even simple classifiers like KNN and cosine similarity can tell them apart without error.
+**Interpreting the result.** With just 20 test images, a single error would have changed the accuracy by five percentage points. The library's underlying deep network produces embeddings that are highly discriminative, meaning the 10 individuals are well separated in the 128-dimensional embedding space. With only 10 classes and 20 test samples, even simple classifiers like KNN and cosine similarity can tell them apart without error.
 
 **Which model is best?** Because all models performed identically, there is no single "best" model in terms of raw accuracy. In a practical sense, SVM and Logistic Regression generally predict faster on larger datasets and are more robust to noise, while KNN and Cosine Similarity are simpler to implement and interpret. For this dataset size, all four are equally effective. That is a finding in itself: at this scale the model choice doesn't matter, the embedding quality does.
 
@@ -122,7 +124,7 @@ Facial recognition technology raises significant ethical concerns.
 
 ## Team Contribution and My Role
 
-I authored two parts of the pipeline:
+As lead software developer, I wrote two parts of the pipeline.
 
 - **Preprocessing script** (`FacialRecognition.py`): resizing, RGB conversion, normalization, and saving to NumPy arrays.
 - **Feature extraction pipeline** (`FeatureExtraction.py`): face detection, alignment, and embedding generation.

@@ -45,3 +45,11 @@ Longwood University's site was the lightest, with 9. None were advertising: 5 we
 ## Takeaway
 
 Most trackers are another third party's code running on the page. Fewer third parties means less data leaking about users and a smaller attack surface, including fewer chances for a malicious ad to slip through.
+
+## Evaluation method
+
+Compare the same page with and without tracking protection using a clean browser profile. Inspect network requests, resource categories and page functionality. Browser caching and content changes can affect comparisons.
+
+## Limitations
+
+Blocking trackers does not prevent all collection or fingerprinting. Review extension permissions, publisher trust and business requirements; use a layered privacy approach.

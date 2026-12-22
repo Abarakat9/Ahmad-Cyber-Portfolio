@@ -52,3 +52,11 @@ Each best practice could be satisfied, violated, or not addressed by the standar
 - **Result:** somewhat satisfies industry best practice for remote work safety and authentication
 
 **Why:** the authentication is reliable, but adding MFA would further enhance the security. The VPN sessions keep remote staff productive, and with minor adjustments the setup can fully meet the NIST guidance.
+
+## Recommendations
+
+Require longer passwords, compromised-password screening, MFA for sensitive systems and throttling of failed authentication. Avoid forced rotation absent evidence of compromise; verify recovery workflows do not defeat MFA. Unique service identities and managed secrets reduce shared credential risks.
+
+## Assurance tests
+
+Check actual policy settings against approved requirements. Test rejection of blocked passwords, recovery authorization, privileged access and rate limiting in a test environment. Record exceptions, business owners and due dates.

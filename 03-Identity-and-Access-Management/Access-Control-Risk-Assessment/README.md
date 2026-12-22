@@ -43,3 +43,11 @@ The system is one commonly used in the optometry field, and I used it constantly
 
 1. **Implement MFA.** This helps ensure only the authorized user is accessing the account in that moment. It matters most for users with sensitive access, for example doctors.
 2. **Monitor audit logs in real time.** This helps detect unauthorized access or suspicious activity, so potential security risks are identified and responded to more quickly.
+
+## Control improvement
+
+Create a central roster of applications, account owners, roles and privileged memberships. Introduce manager and application owner approval, separation of duties and lifecycle triggers for joiners, movers and leavers. Time-limit emergency grants and verify removal.
+
+## Evidence and follow-up
+
+Reconcile active accounts against personnel records, sample granted permissions against approved business roles, and record orphaned identities. Prioritize excessive privileged access and document residual risk. Repeat the sample after remediation.

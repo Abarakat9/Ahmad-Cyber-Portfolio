@@ -31,3 +31,11 @@ So a file showing up in the list doesn't mean you can get it back.
 ## Takeaway
 
 Deleted doesn't mean gone. This is the other side of [Eraser](../Eraser-Secure-Deletion/): forensics teams use recovery tools like this to pull back evidence, and it's why drives need a proper wipe before they're reused or thrown out.
+
+## Evidence handling
+
+File recovery depends on filesystem metadata, overwrite activity and storage technology. Avoid writing recovered files back to the source disk. When formal evidence preservation is required, work from a verified forensic image.
+
+## Interpretation
+
+Record file name, recovery destination, condition and hash if available. Successful recovery shows residual data in that test; a failure does not establish that all copies are irrecoverable.

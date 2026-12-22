@@ -30,3 +30,11 @@ It's also a good reminder to read the log. "Completed" in the status column didn
 ## Takeaway
 
 This works both ways. It's how you properly dispose of sensitive data, and it's also an anti-forensics tool. If an investigator finds Eraser or a similar wiper run on a suspect machine right before an incident, that's a sign someone may have been covering their tracks.
+
+## Media-specific limitations
+
+Overwriting may be appropriate for some magnetic media, but SSD wear leveling, cloud replicas and snapshots can retain inaccessible copies. Select sanitization based on the media type and sensitivity rather than a fixed number of passes.
+
+## Verification
+
+Record asset identity, selected method, completion status and independent verification. Include replicas and backups in retention review. The lab demonstrates a software deletion workflow, not certified sanitization of all media.
