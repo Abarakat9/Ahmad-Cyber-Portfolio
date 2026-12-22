@@ -1,6 +1,6 @@
 # Phishing Unfolding | Splunk investigation
 
-**TryHackMe SOC Simulator · Blue Team · Incident triage**
+**SOC Simulator · Blue Team · Incident triage**
 
 I worked a queue of alerts during a simulated phishing incident. The hard part was deciding which events belonged together. I identified suspicious PowerShell execution, reverse shell connections and DNS requests, classified the alerts and wrote case reports.
 
