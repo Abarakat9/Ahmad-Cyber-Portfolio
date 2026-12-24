@@ -1,6 +1,6 @@
 ![Ahmad Barakat, Security Analyst. Malware, threat hunting and incident response.](assets/banner.jpg)
 
-<img align="right" width="135" alt="Ahmad Barakat" src="assets/ahmad-barakat.webp">
+<img align="right" width="135" alt="Ahmad Barakat" src="assets/Ahmad-Barakat-Cropped-Headshot.png">
 
 I’m Ahmad Barakat, a University of Kansas graduate with a B.A.S. in Applied Cybersecurity (Honor Roll). I’m from Palestine and based in the Kansas City area. I use Windows logs, packet captures and SIEM searches to investigate security alerts. These are my lab reports, project notes and policies.
 
